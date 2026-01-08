@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1070182335757",
+    "project_id": "log2learn-acd62",
+    "storage_bucket": "log2learn-acd62.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1070182335757:android:b25da364962577513adc44",
+        "android_client_info": {
+          "package_name": "com.example.log2learn"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB2Fh2yAgJJTb2n_2UKUJAb9oooOLh8wkQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
